@@ -68,7 +68,8 @@ A small selection of systems and experiments I’ve enjoyed building.
     <td width="50%" valign="top">
       <h3>◈ &nbsp; <a href="https://github.com/VishwakarmaSanket/customer-support-ai-agent">Grounded Customer Support Agent</a></h3>
       <p>Support workflow that classifies customer intent, retrieves similar historical cases, generates evidence-grounded replies, and escalates when context or retrieval confidence is insufficient.</p>
-      <sub><strong>Python · LLMs · Embeddings · Semantic Retrieval · Groq</strong></sub>
+      <sub><strong>Python · Embeddings · Semantic Retrieval · Groq</strong></sub>
+      <p align="center"><img width="100%" src="https://raw.githubusercontent.com/VishwakarmaSanket/customer-support-ai-agent/main/assets/architecture.jpeg" alt="Customer support AI agent system architecture" /></p>
     </td>
     <td width="50%" valign="top">
       <h3>◈ &nbsp; <a href="https://github.com/VishwakarmaSanket/AI-Battle-Arena">AI Battle Arena</a></h3>
@@ -84,14 +85,14 @@ A small selection of systems and experiments I’ve enjoyed building.
     </td>
     <td width="50%" valign="top">
       <h3>◈ &nbsp; <a href="https://github.com/VishwakarmaSanket/Moodify">Moodify</a></h3>
-      <p>Mood-aware music experience using facial-expression signals and mood input to find relevant tracks. Integrates a React client, Express API, MongoDB, and Spotify-related music workflows.</p>
-      <sub><strong>React · Node.js · Express · MongoDB · MediaPipe · Spotify API</strong></sub>
+      <p>Mood-aware music experience using MediaPipe facial-expression detection or manual mood selection to build playlists. Users can also upload mood-tagged tracks, review mood history, and play songs in the browser.</p>
+      <sub><strong>React · Node.js · Express · MongoDB · MediaPipe · Redis · ImageKit</strong></sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://sanket-vishwakarma-portfolio.vercel.app/work"><strong>Explore all selected work and design case studies →</strong></a>
+  <a href="https://sanket-vishwakarma-portfolio.vercel.app/"><strong>Explore selected work and design case studies →</strong></a>
 </p>
 
 ---
@@ -101,7 +102,7 @@ A small selection of systems and experiments I’ve enjoyed building.
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,react,nextjs,nodejs,express,tailwind,html,css" alt="Languages and application development technologies" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv,mongodb,postgres,mysql,redis,docker,kubernetes,git,github,figma" alt="AI, data, infrastructure and design technologies" />
+  <img src="https://skillicons.dev/icons?i=pytorch,mongodb,mysql,redis,docker,kubernetes,git,github,figma,sass,fastapi&perline=11" alt="AI, data, infrastructure and design technologies" />
 </p>
 
 <p align="center">
