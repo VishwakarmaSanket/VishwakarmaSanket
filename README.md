@@ -1,99 +1,134 @@
 <div align="center">
 
-# Sanket Vishwakarma
+<img src="https://capsule-render.vercel.app/api?type=rect&height=250&section=header&text=SANKET%20VISHWAKARMA&fontSize=44&fontColor=F4F6FF&fontAlignY=42&desc=SOFTWARE%20ENGINEERING%20%C2%B7%20APPLIED%20AI%20%C2%B7%20PRODUCT%20DESIGN&descSize=14&descAlignY=64&descColor=C7D2FE&color=0:0B1020,48:171C35,100:343A68" width="100%" alt="Sanket Vishwakarma — Software Engineering, Applied AI and Product Design" />
 
-**Full-Stack Developer · AI Applications · Product Design**
+<p>
+  <a href="https://sanket-vishwakarma-portfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore%20my%20work-6875D9?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/sanket-vishwakarma/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-303A59?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:sanketvkarma10.work@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20hello-303A59?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-Computer Engineering student building web products, AI workflows, and thoughtful interfaces.
+<sub>Computer Engineering · Pune, India</sub>
 
-[Portfolio](https://sanket-vishwakarma-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sanket-vishwakarma/) · [Email](mailto:sanketvkarma10.work@gmail.com)
+</div>
+
+<br/>
+
+<div align="center">
+
+**I like turning complex ideas into useful, well-crafted products.**
+
+I work across the stack — from shaping the user experience to building APIs, AI workflows, and the systems behind them.
 
 </div>
 
 ---
 
-## About
+## What I build
 
-I’m a **Computer Engineering student** focused on full-stack development and AI applications, with a strong interest in product design.
-
-I like working end-to-end — understanding the problem, shaping the experience, designing the system, and building the software.
-
-My current direction is toward **software engineering**, with a particular interest in **AI-powered products, backend systems, developer tools, and product-focused engineering**.
-
----
-
-## Currently
-
-**Building**  
-[Loveable](https://github.com/VishwakarmaSanket/Lovable-Project) — an evolving AI developer environment exploring isolated sandboxes, AI orchestration, authentication, and Kubernetes-based infrastructure.
-
-**Learning**  
-Data Structures & Algorithms, databases, operating systems, computer networks, system design, and distributed systems.
-
-**Exploring**  
-LLM applications, RAG, agentic workflows, AI evaluation, backend architecture, and infrastructure.
-
-**Designing**  
-Product experiences in Figma, with a focus on user flows, interaction design, simplicity, and reusable systems.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">01 &nbsp; Software Engineering</h3>
+      <p align="center">Full-stack applications, backend services, API design, and infrastructure that make products work end to end.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">02 &nbsp; Applied AI</h3>
+      <p align="center">LLM applications, retrieval pipelines, agent orchestration, computer vision, and evaluation workflows.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">03 &nbsp; Product Design</h3>
+      <p align="center">Research-led problem framing, user flows, interaction design, and clear interfaces built around real needs.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Selected Work
+## Selected work
 
-### [Loveable — AI Developer Environment](https://github.com/VishwakarmaSanket/Lovable-Project)
+A small selection of systems and experiments I’ve enjoyed building.
 
-An evolving developer environment exploring isolated code execution, AI orchestration, authentication, notifications, and Kubernetes infrastructure.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>◈ &nbsp; <a href="https://github.com/VishwakarmaSanket/Augle-AI-Intern-Assignment">Augle AI — Vision &amp; RAG Auditor</a></h3>
+      <p>Computer-vision pipeline for industrial robotic-arm detection, from source-verified image collection and human-reviewed COCO annotations to a custom PyTorch detector. Includes deterministic dataset audits and a project-aware RAG assistant.</p>
+      <sub><strong>Python · PyTorch · OpenCV · Grounding DINO · FastAPI · ChromaDB</strong></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>◈ &nbsp; <a href="https://github.com/VishwakarmaSanket/Lovable">Lovable — AI Developer Environment</a></h3>
+      <p>An evolving environment exploring isolated application sandboxes. The repository separates sandbox provisioning, preview routing, agent execution, AI orchestration, authentication, and Kubernetes infrastructure.</p>
+      <sub><strong>React · Vite · Node.js · LangGraph · Docker · Kubernetes</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>◈ &nbsp; <a href="https://github.com/VishwakarmaSanket/customer-support-ai-agent">Grounded Customer Support Agent</a></h3>
+      <p>Support workflow that classifies customer intent, retrieves similar historical cases, generates evidence-grounded replies, and escalates when context or retrieval confidence is insufficient.</p>
+      <sub><strong>Python · LLMs · Embeddings · Semantic Retrieval · Groq</strong></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>◈ &nbsp; <a href="https://github.com/VishwakarmaSanket/AI-Battle-Arena">AI Battle Arena</a></h3>
+      <p>Multi-model evaluation experiment: send the same prompt to independent model providers in parallel, then use a separate judge model and structured scoring to compare their responses.</p>
+      <sub><strong>TypeScript · React · Express · LangChain · LangGraph · Zod</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>◈ &nbsp; <a href="https://github.com/VishwakarmaSanket/Perplexity">Perplexity-style AI Search</a></h3>
+      <p>Full-stack conversational search application combining Gemini with Tavily search augmentation, persistent chat history, authenticated sessions, and Markdown-based responses.</p>
+      <sub><strong>React · Node.js · Express · MongoDB · Gemini · Tavily</strong></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>◈ &nbsp; <a href="https://github.com/VishwakarmaSanket/Moodify">Moodify</a></h3>
+      <p>Mood-aware music experience using facial-expression signals and mood input to find relevant tracks. Integrates a React client, Express API, MongoDB, and Spotify-related music workflows.</p>
+      <sub><strong>React · Node.js · Express · MongoDB · MediaPipe · Spotify API</strong></sub>
+    </td>
+  </tr>
+</table>
 
-`TypeScript` `Node.js` `React` `Docker` `Kubernetes` `AI`
-
-### [Customer Support AI Agent](https://github.com/VishwakarmaSanket/customer-support-ai-agent)
-
-A support workflow that combines intent classification, semantic retrieval, grounded response generation, and human escalation, with a focus on evidence-backed automation.
-
-`Python` `RAG` `Embeddings` `LLMs` `Semantic Search`
-
-### [AI Battle Arena](https://github.com/VishwakarmaSanket/AI-Battle-Arena)
-
-A multi-model LLM evaluation experiment using LangGraph to run model responses in parallel and evaluate them through a separate judge model.
-
-`TypeScript` `LangChain` `LangGraph` `Gemini` `Mistral` `Cohere`
+<p align="center">
+  <a href="https://sanket-vishwakarma-portfolio.vercel.app/work"><strong>Explore all selected work and design case studies →</strong></a>
+</p>
 
 ---
 
-## Product & UX Design
+## Technologies I work with
 
-Selected product design work across **Finnovo**, **Nudge**, and **Taj** — covering problem framing, research, user flows, interaction design, and high-fidelity prototyping.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,react,nextjs,nodejs,express,tailwind,html,css" alt="Languages and application development technologies" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv,mongodb,postgres,mysql,redis,docker,kubernetes,git,github,figma" alt="AI, data, infrastructure and design technologies" />
+</p>
 
-**[View design work →](https://sanket-vishwakarma-portfolio.vercel.app/)**
-
----
-
-## Stack
-
-| Area | Technologies |
-|---|---|
-| **Languages** | JavaScript · TypeScript · Python · C++ |
-| **Frontend** | React · Next.js · Tailwind CSS · Redux Toolkit |
-| **Backend** | Node.js · Express.js · REST APIs · WebSockets |
-| **AI** | LangChain · LangGraph · RAG · LLM Applications |
-| **Data** | PostgreSQL · MongoDB · MySQL · Redis |
-| **Infrastructure** | Docker · Kubernetes · Git · GitHub |
-| **Design** | Figma |
+<p align="center">
+  <sub>Also exploring: LangChain · LangGraph · RAG · Gemini · REST APIs · WebSockets</sub>
+</p>
 
 ---
 
-## Education
+## GitHub activity
 
-**B.E. — Computer Engineering**  
-Ajeenkya DY Patil School of Engineering · Savitribai Phule Pune University  
-`2023 — 2027`
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=VishwakarmaSanket&show_icons=true&hide_border=true&bg_color=00000000&title_color=7C83D8&icon_color=7C83D8&text_color=8B93A7&rank_icon=github" alt="GitHub contribution and repository statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VishwakarmaSanket&layout=compact&hide_border=true&bg_color=00000000&title_color=7C83D8&text_color=8B93A7&langs_count=6" alt="Most used programming languages" />
+
+</div>
 
 ---
 
 <div align="center">
 
-**Building, learning, and shipping.**
+**Curious by default. Thoughtful in design. Hands-on in engineering.**
 
-[github.com/VishwakarmaSanket](https://github.com/VishwakarmaSanket)
+<a href="https://github.com/VishwakarmaSanket">GitHub</a>
+&nbsp;·&nbsp;
+<a href="https://sanket-vishwakarma-portfolio.vercel.app/">Portfolio</a>
+&nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/sanket-vishwakarma/">LinkedIn</a>
 
 </div>
